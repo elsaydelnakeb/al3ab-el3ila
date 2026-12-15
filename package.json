@@ -1,0 +1,16 @@
+{
+  "name": "family-games",
+  "version": "1.0.0",
+  "description": "ألعاب العيلة: لودو ودومينو وإكس أو وأربعة في صف وأسئلة ورسم وتخمين أونلاين",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
